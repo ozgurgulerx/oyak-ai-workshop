@@ -1,0 +1,107 @@
+site_name: OYAK AI Workshop — Preparation Kit
+site_description: Full-day AI ideation workshop knowledge base for OYAK Mining & Steel
+site_url: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.integrate
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home:
+      - index.md
+      - Executive Summary: executive-summary.md
+  - Industry Landscape:
+      - 01-industry-landscape/index.md
+      - Consultancy Consensus: 01-industry-landscape/consultancy-consensus.md
+      - Microsoft Manufacturing Thesis: 01-industry-landscape/microsoft-manufacturing-thesis.md
+      - Global Competitors: 01-industry-landscape/global-competitors.md
+      - Competitor Comparison: 01-industry-landscape/competitor-comparison.md
+      - What Works & What Doesn't: 01-industry-landscape/what-works-what-doesnt.md
+      - Time Horizons: 01-industry-landscape/time-horizons.md
+  - OYAK Current State:
+      - 02-oyak-current-state/index.md
+      - Erdemir: 02-oyak-current-state/erdemir.md
+      - İsdemir: 02-oyak-current-state/isdemir.md
+      - Ermaden: 02-oyak-current-state/ermaden.md
+      - Ersem: 02-oyak-current-state/ersem.md
+      - Erdemir Mühendislik: 02-oyak-current-state/erdemir-muhendislik.md
+      - OMM & OYAK Ecosystem: 02-oyak-current-state/omm-merkez.md
+      - Maturity Assessment: 02-oyak-current-state/maturity-assessment.md
+      - Evidence Register: 02-oyak-current-state/evidence-register.md
+  - Use Cases:
+      - 03-use-cases/index.md
+      - Process Optimisation: 03-use-cases/process-optimisation.md
+      - Predictive Maintenance: 03-use-cases/predictive-maintenance.md
+      - Quality & Vision: 03-use-cases/quality-vision.md
+      - Planning & Scheduling: 03-use-cases/planning-scheduling.md
+      - Energy & Decarbonisation: 03-use-cases/energy-decarbonisation.md
+      - Safety & Environment: 03-use-cases/safety-environment.md
+      - Autonomous Logistics: 03-use-cases/autonomous-logistics.md
+      - Knowledge Copilots: 03-use-cases/knowledge-copilots.md
+      - Digital Twins: 03-use-cases/digital-twins.md
+      - Supply Chain & Procurement: 03-use-cases/supply-chain-procurement.md
+      - Mining AI: 03-use-cases/mining-ai.md
+      - Workforce Enablement: 03-use-cases/workforce-enablement.md
+  - Microsoft Stack:
+      - 04-microsoft-stack/index.md
+      - Architecture: 04-microsoft-stack/architecture.md
+      - Azure IoT Operations: 04-microsoft-stack/azure-iot-operations.md
+      - Fabric & OneLake: 04-microsoft-stack/fabric-onelake.md
+      - Copilot & Agents: 04-microsoft-stack/copilot-agents.md
+      - Reference Cases: 04-microsoft-stack/reference-cases.md
+      - Maturity Path: 04-microsoft-stack/maturity-path.md
+  - Workshop Design:
+      - 05-workshop-design/index.md
+      - "Session 1: Industry Landscape": 05-workshop-design/session-1-landscape.md
+      - "Session 2: Current State": 05-workshop-design/session-2-current-state.md
+      - "Session 3: Ideation": 05-workshop-design/session-3-ideation.md
+      - "Session 4: Roadmap": 05-workshop-design/session-4-roadmap.md
+      - Facilitation Guide: 05-workshop-design/facilitation-guide.md
+      - Use-Case Canvas: 05-workshop-design/templates/use-case-canvas.md
+      - Prioritisation Matrix: 05-workshop-design/templates/prioritisation-matrix.md
+      - Roadmap Template: 05-workshop-design/templates/roadmap-template.md
+  - Appendices:
+      - Glossary: appendices/glossary.md
+      - Source Documents: appendices/source-documents.md
+      - Value-Chain Map: appendices/value-chain-map.md
+      - Consultancy Source Index: appendices/consultancy-source-index.md
